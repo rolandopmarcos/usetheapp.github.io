@@ -1,0 +1,5 @@
+node_modules/
+.env
+.DS_Store
+/UseTheApp/nbproject/private/
+/UseTheApp/node_modules/
